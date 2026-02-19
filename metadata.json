@@ -1,0 +1,8 @@
+{
+  "name": " Luminaryx AI",
+  "description": "An advanced multimodal AI assistant featuring real-time voice interaction, high-fidelity audio visualization, and a sleek dark-luminescent interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
